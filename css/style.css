@@ -71,6 +71,11 @@ p {
   margin-bottom: 15px;
 }
 
+.image-card:last-child img {
+  width: 120%;
+  max-width: 500px;
+}
+
 .image-card p {
   font-size: 18px;
   color: white;
